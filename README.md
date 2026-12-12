@@ -1,15 +1,33 @@
-# GoWorld.Digital · Agency V1
+# GoWorld.Digital · Website e plataforma de clientes
 
-Static commercial site. Serve this directory at the origin root. The [brief](docs/WEBSITE-BRIEF.md) records the initial scope. [Contributor instructions](AGENTS.md) still apply.
+**V2.0.0 · base técnica** · Next.js 16, React 19, TypeScript estrito, Node 24 e npm. O catálogo é público e os planos são gerados no navegador. Não há contas, vendas, análise com IA ou sincronização CRM em produção neste código.
 
-## Run and check
+[Estado e próxima missão](docs/ESTADO.md) · [Plano de produto e engenharia](docs/PLANO.md) · [Contratos de dados e APIs](docs/CONTRATOS.md) · [Operação e publicação](docs/OPERACAO.md) · [Instruções para agentes](AGENTS.md)
 
-Run `node tests/smoke.cjs` from the root for simulated interactions and file references. Serve with `python3 -m http.server 8080` for real device checks. No install or build command. Use Vercel Other, root directory, no output override, on an eligible commercial plan. Never publish internal documents.
+## Começar em cinco minutos
 
-The Portuguese homepage has the studio orbit, showreel, library and local seven-day planner. The English overview links to Portuguese tools. Market is a forthcoming catalogue. No payment, CRM, analytics, external profile analysis or contact submission is enabled. The project name is used locally for the downloaded text file.
+1. Usar Node 24 e executar `npm ci` na raiz.
+2. Executar `npm run dev` e abrir http://localhost:3000.
+3. Para validar a versão de produção, parar o servidor de desenvolvimento, executar `npm run build`, depois `npm run typecheck` e `npm start`. Noutro terminal correr `npm test`. Ver os requisitos do navegador no guia de operação.
 
-The six AI-generated visual studies are illustrative, not client work. The orbital symbol is a digital raster asset. The custom carousel draws on the supplied Solid Bits example. Other visual references include React Bits, Vue Bits, Canvas UI, Open Design, Design Prompts and OpenShaders. No third-party runtime is required.
+A versão atual não exige chaves, base de dados ou serviços pagos. O repositório não inclui ficheiros de ambiente.
 
-## Release
+## O que existe
 
-Before switching goworld.digital, verify the six images, drag, arrow keys, Escape, focus, reduced motion, WebGL fallback, playback, download, mobile layouts and page timings on the preview. Record the former production deployment for rollback. Keep app.goworld.digital and existing mail records unchanged. Reassign the apex only after cutover approval. Roll back by restoring its former assignment.
+| Caminho | O que verificar | Fonte |
+|---|---|---|
+| / | Órbita com seis imagens, showreel, serviços, biblioteca, plano local, comércio | app/page.tsx e public/*.js |
+| /market | Três produtos em preparação | lib/catalog.ts |
+| /consultoria | Seleção de área e encaminhamento para o guia | app/consultoria/page.tsx |
+| /area | Demonstração pública com produto selecionado por ID | app/area/page.tsx |
+| /en.html | Apresentação curta em inglês | public/en.html |
+| /api/v1/catalog | GET de produtos, sem preços nem checkout | app/api/v1/catalog/route.ts |
+| /api/v1/health | GET do estado do processo web | app/api/v1/health/route.ts |
+
+**Próxima entrega recomendada** — autenticação e isolamento de clientes em desenvolvimento. Criar uma rota privada distinta de /area e provar que duas contas nunca conseguem ler os dados uma da outra. Ver GWD-02 no plano.
+
+## Publicação
+
+Na conta Vercel GoWorld-Digital, escolher **Next.js**, raiz `./`, Node 24, comandos e saída automáticos. O preset Other só corresponde à [V1 estática](https://github.com/GoWorld-Digital/gwd-Web-Ecosystem/tree/61aaaa0216ca9df1cef9b740480e20fb00c09589). A publicação da V2 requer runtime de servidor. Não servir a raiz com um servidor de ficheiros. Confirmar elegibilidade da conta e obter uma prévia antes de mudar o domínio.
+
+O [brief original](docs/WEBSITE-BRIEF.md) explica a visão. [gwd-agency](https://github.com/GoWorld-Digital/gwd-agency) mantém ofertas, operações e governação. [GWD-Design](https://github.com/GoWorld-Digital/GWD-Design) é a referência de produção criativa. Materiais visuais gerados para estudos internos não representam clientes ou resultados.
