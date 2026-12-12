@@ -36,7 +36,7 @@ function pick(i){
  if(i===0)sample.innerHTML='<div class="words" aria-label="GoWorld">'+[...'GoWorld.'].map((c,k)=>'<b aria-hidden="true" style="--i:'+k+'">'+c+'</b>').join('')+'</div>';
  if(i===1||i===2){
  let alt=i===2;
- sample.innerHTML='<div class="landing '+(alt?'alt':'')+'"><div><div class="meta" style="color:inherit">Estudo / 0'+i+'</div><h3>'+(alt?'CORRE<br>MAIS.':'Pele ao<br>natural.')+'</h3><button>'+(alt?'Explorar coleção':'Descobrir a fórmula')+' ↗</button></div><div class="shot"><div class="art" '+art(alt?4:0)+'></div></div></div>';
+ sample.innerHTML='<div class="landing '+(alt?'alt':'')+'"><div><div class="meta" style="color:inherit">Estudo / 0'+i+'</div><h3>'+(alt?'CORRE<br>MAIS.':'Pele ao<br>natural.')+'</h3><button>'+(alt?'Explorar coleção':'Descobrir a fórmula')+' →</button></div><div class="shot"><div class="art" '+art(alt?4:0)+'></div></div></div>';
  sample.querySelector('button').onclick=()=>show('<div class="art" '+art(alt?4:0)+'></div><small>Exemplo de página de produto</small><h2>'+(alt?'Série 01':'Essencial')+'</h2><p>'+(alt?'Escolhe a cor para ver a seleção.':'Um cuidado diário de textura leve. Embalagem de 50 ml.')+'</p>'+(alt?'<label>Cor<select><option>Branco e lima</option><option>Grafite</option></select></label>':'')+'<small>Estudo conceptual · Sem venda</small>')
  }
  if(i===3){sample.innerHTML='<canvas aria-label="Ondas de luz interativas"></canvas>';if(!light()){sample.innerHTML='<div class="words"><b>GWD.</b></div>';caption.textContent='WebGL indisponível. Alternativa em tipografia animada.'}}

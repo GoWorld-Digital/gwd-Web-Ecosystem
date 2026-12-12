@@ -110,7 +110,6 @@ section{padding-block:64px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
 
-.stage.assemble .tile{transform:translate(-50%,-30%) translateZ(-620px) rotateY(65deg)!important;opacity:0!important}
 
 @media(max-width:410px){header .pill{padding:11px;font-size:12px}
 #menu{font-size:14px}
@@ -131,7 +130,6 @@ header{padding-block:16px}
 .stage{height:clamp(325px,42vw,660px);margin:5px -6vw 18px;perspective:1300px}
 .stage:before{content:'';position:absolute;inset:28% 12%;border:1px solid #ceff4255;border-radius:50%}
 .stage .tile{width:clamp(134px,21vw,335px);transition:filter .2s;border-radius:5px}
-.stage.assemble .tile{transition:none}
 .stage:active{cursor:grabbing}
 
 #office,.panel select,.panel input,dialog{background:#181d18}
@@ -249,3 +247,12 @@ section{padding-block:54px}
 }
 
 .still{display:block;width:100%;height:auto;margin-bottom:20px}article{min-width:0}
+.topic{display:flex;justify-content:space-between;padding:24px 0;border-top:1px solid var(--line);font-size:clamp(23px,3vw,42px);letter-spacing:-.04em}
+#market article a{text-decoration:underline;text-underline-offset:4px}
+#market article a:hover{color:#455316}
+header.wrap{gap:16px;flex-wrap:wrap}
+@media(max-width:530px){header.wrap{font-size:14px}header.wrap .brand{width:100%}}
+@media(prefers-reduced-motion:no-preference){
+ .stage.arrive .tile img{animation:focusIn .85s cubic-bezier(.2,.75,.3,1)}
+ @keyframes focusIn{from{transform:scale(1.22)}to{transform:scale(1)}}
+}
