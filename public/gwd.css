@@ -256,3 +256,11 @@ header.wrap{gap:16px;flex-wrap:wrap}
  .stage.arrive .tile img{animation:focusIn .85s cubic-bezier(.2,.75,.3,1)}
  @keyframes focusIn{from{transform:scale(1.22)}to{transform:scale(1)}}
 }
+.launch article{border-top:1px solid var(--line);padding-top:18px}
+.launch article a{font-size:clamp(24px,2.2vw,38px);letter-spacing:-.04em}
+.launch article p{margin:8px 0 26px}
+#campus{background:#151915}
+.panel textarea{display:block;box-sizing:border-box;resize:vertical;width:100%;margin-top:8px;background:#181d18;color:inherit;font:inherit;border:1px solid var(--line);padding:14px}
+.panel button:disabled{opacity:.55;cursor:default}
+dialog .pill{margin:5px 0}
+@media(min-width:851px) and (max-width:1230px){header .brand span{display:none}header{padding-inline:2vw;gap:9px}nav{font-size:13px;gap:1.25vw}}

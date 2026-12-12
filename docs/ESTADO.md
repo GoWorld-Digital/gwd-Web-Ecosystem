@@ -7,7 +7,13 @@ Assinatura institucional da GoWorld.Digital aprovada pelo responsável do projet
 - EN — **Learn. Create. Sell. Grow.**
 - PT — **Aprende. Cria. Vende. Cresce.**
 
-A assinatura aplica-se à GWD. A escolha do modelo de integração com o AtlasClub continua em avaliação. Esta decisão não altera a assinatura do AtlasClub, não aprova uma licença Enterprise e não cria organizações ou partilha de dados.
+A assinatura aplica-se à GWD. A integração segue o Atlas-Communities e limita-se à referência pública ao campus. Esta decisão não altera a assinatura do AtlasClub, não aprova uma licença Enterprise e não cria organizações ou partilha de dados.
+
+## Fecho institucional · Agência
+
+Ver [fronteiras das marcas](MARCAS.md). O site inclui briefing local, ligação ao campus, assinatura PT/EN e percursos de diagnóstico, lançamento e modernização. A área demo saiu da navegação principal. O catálogo permanece consultável. Build, TypeScript e Chromium passaram nas cinco larguras abaixo, incluindo a seleção de modernização e download do briefing. A captura de referência está em site-pt.webp.
+
+Antes da publicação, confirmar o contacto, testar o link de email com destinatário aprovado, rever o conteúdo em prévia GoWorld-Digital e fazer QA independente. A página não envia mensagens diretamente. Não assumir que a equipa Vercel está ligada nem que o domínio já foi migrado.
 
 ## Ponto de partida
 

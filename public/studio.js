@@ -12,7 +12,7 @@ const art=i=>'style="--image:url(assets/p'+i+'.webp)"', stage=$('.stage'),dialog
 function consult(i){$('#agent').selectedIndex=i;$('#plan').replaceChildren();location.hash='office';$('#agent').focus({preventScroll:true})}
 function show(html){content.innerHTML=html;if(!dialog.open)dialog.showModal()}
 $('#closeD').onclick=()=>dialog.close();
-function service(i){show('<div class="art" '+art(i)+'></div><small>Serviço / 0'+(i+1)+'</small><h2>'+offers[i][0]+'</h2><p>'+offers[i][1]+'</p><button class="pill fill" id="go">Preparar plano →</button>');$('#go').onclick=()=>{dialog.close();consult([1,1,0,1,2,0][i])}}
+function service(i){show('<div class="art" '+art(i)+'></div><small>Serviço / 0'+(i+1)+'</small><h2>'+offers[i][0]+'</h2><p>'+offers[i][1]+'</p><a class="pill fill" href="/projeto?servico='+i+'">Preparar projeto →</a> <button class="pill" id="go">Guia gratuito</button>');$('#go').onclick=()=>{dialog.close();consult([1,1,0,1,2,0][i])}}
 let at=0,start=null,ignore=false;
 const tiles=offers.map(([n],i)=>{let b=document.createElement('button');b.innerHTML='<span>'+n+'</span> →';b.onclick=()=>service(i);$('.list').append(b);stage.insertAdjacentHTML('beforeend','<button class="tile art" aria-label="'+n+'"><img draggable="false" width="508" height="508" alt="" src="assets/p'+i+'.webp"></button>');let t=stage.lastChild;t.onclick=()=>{if(!ignore)i===at?service(i):turn(target+(i-at+9)%6-3)};return t});
 let position=0,target=0,moving=0,lastX=0,velocity=0,lastTick=0;

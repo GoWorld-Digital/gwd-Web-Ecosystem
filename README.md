@@ -4,6 +4,12 @@
 
 [Estado e próxima missão](docs/ESTADO.md) · [Plano de produto e engenharia](docs/PLANO.md) · [Contratos de dados e APIs](docs/CONTRATOS.md) · [Operação e publicação](docs/OPERACAO.md) · [Instruções para agentes](AGENTS.md)
 
+**Aprende. Cria. Vende. Cresce.** · **Learn. Create. Sell. Grow.**
+
+[Prévia da página em Chromium](docs/site-pt.webp) · [Fronteiras das marcas](docs/MARCAS.md)
+
+A agência apresenta o trabalho e prepara propostas em /projeto. A comunidade e a formação ficam no AtlasClub. O briefing pode ser descarregado sem conta. Para disponibilizar o link de email, definir GWD_CONTACT_EMAIL com um endereço comercial público validado. Nunca usar uma credencial neste campo.
+
 ## Começar em cinco minutos
 
 1. Usar Node 24 e executar `npm ci` na raiz.
@@ -17,6 +23,7 @@ A versão atual não exige chaves, base de dados ou serviços pagos. O repositó
 | Caminho | O que verificar | Fonte |
 |---|---|---|
 | / | Órbita com seis imagens, showreel, serviços, biblioteca, plano local, comércio | app/page.tsx e public/*.js |
+| /projeto | Briefing local em PT ou EN, com email opcional | app/projeto/brief.tsx |
 | /market | Três produtos em preparação | lib/catalog.ts |
 | /consultoria | Seleção de área e encaminhamento para o guia | app/consultoria/page.tsx |
 | /area | Demonstração pública com produto selecionado por ID | app/area/page.tsx |
