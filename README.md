@@ -23,6 +23,8 @@ A versão atual não exige chaves, base de dados ou serviços pagos. O repositó
 | Caminho | O que verificar | Fonte |
 |---|---|---|
 | / | Órbita com seis imagens, showreel, serviços, biblioteca, plano local, comércio | app/page.tsx e public/*.js |
+| /servicos/[slug] | Seis serviços com ligação direta ao briefing | lib/services.ts |
+| /privacidade | Tratamento local e email opcional | app/privacidade/page.tsx |
 | /projeto | Briefing local em PT ou EN, com email opcional | app/projeto/brief.tsx |
 | /market | Três produtos em preparação | lib/catalog.ts |
 | /consultoria | Seleção de área e encaminhamento para o guia | app/consultoria/page.tsx |

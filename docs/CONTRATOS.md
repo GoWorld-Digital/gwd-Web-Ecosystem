@@ -47,3 +47,7 @@ Para escritas repetíveis usar chave de idempotência vinculada à identidade, o
 **Consulta** — recebida → validada → em análise → revisão → entregue. Permitir cancelamento e falha explícitos. A repetição respeita o orçamento já gasto. Recolha apenas de destinos públicos permitidos, com limites de redirecionamento, tempo e tamanho. Separar os documentos externos das instruções dos agentes.
 
 **CRM** — gravar pedido e evento na mesma transação. O adaptador regista o identificador externo e evita duplicados. Após tentativas limitadas, reprocessar com autorização e o mesmo ID. A retirada de consentimento deve ser respeitada também na repetição.
+
+## Serviços públicos
+
+A ordem de lib/services.ts corresponde aos códigos de serviço 0 a 5 do briefing. Os códigos 6 e 7 ficam reservados para diagnóstico e modernização. Em /servicos/[slug] apenas os seis caminhos gerados são válidos. O briefing continua local e o endereço GWD_CONTACT_EMAIL, se definido, é público.

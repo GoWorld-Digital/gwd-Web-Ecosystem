@@ -1,5 +1,11 @@
 # Continuidade · 12 de dezembro de 2026
 
+## Entrega do site comercial · main
+
+Seis páginas de serviço, perguntas frequentes, privacidade e página 404. Build e tipos passaram com Node 24. Chromium passou em cinco larguras na página inicial e no percurso de modernização. Testámos ainda os seis encaminhamentos para o briefing e o erro 404. A captura anterior antecede esta entrega.
+
+Próximo passo do responsável — importar main na Vercel como Next.js, raiz ./ e Node 24. Validar a prévia e, se desejado, configurar GWD_CONTACT_EMAIL com uma caixa pública. Sem essa variável só há download do briefing. Não foram alterados DNS, alojamento ou serviços externos.
+
 ## Identidade · decisão aprovada em 12 de dezembro de 2026
 
 Assinatura institucional da GoWorld.Digital aprovada pelo responsável do projeto.
