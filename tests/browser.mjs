@@ -59,6 +59,18 @@ try {
   await page.click('#plan button')
   assert.equal((await save).suggestedFilename(),'Plano-GWD.txt')
  }
+ await page.goto('/')
+ const routes=await page.locator('.routes a').evaluateAll(nodes=>nodes.map(a=>a.href))
+ assert.equal(routes.length,6)
+ for(const [i,url] of routes.entries()){
+  await page.goto(url)
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+  await page.locator('main .fill').click()
+  assert.equal(await page.locator('select').inputValue(),String(i))
+ }
+ await page.goto('/privacidade')
+ assert.equal(await page.locator('main h3').count(),3)
+ assert.equal((await page.request.get('/servicos/invalid')).status(),404)
  await page.goto('/en.html')
  assert.equal(await page.locator('article').count(),6)
  const catalog=await (await page.request.get('/api/v1/catalog')).json()

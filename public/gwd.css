@@ -264,3 +264,12 @@ header.wrap{gap:16px;flex-wrap:wrap}
 .panel button:disabled{opacity:.55;cursor:default}
 dialog .pill{margin:5px 0}
 @media(min-width:851px) and (max-width:1230px){header .brand span{display:none}header{padding-inline:2vw;gap:9px}nav{font-size:13px;gap:1.25vw}}
+
+.detail h1{font-size:clamp(36px,5.2vw,96px)}
+.detail h2{font-size:clamp(32px,3.3vw,64px);line-height:1.05;letter-spacing:-.045em}
+.detail h3{margin-top:26px;color:var(--a)}
+.detail p{margin:12px 0 24px}
+.detail img{max-height:52vh;object-fit:cover;border-radius:18px}
+.routes{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.routes a{padding:9px 14px;border:1px solid var(--line);border-radius:24px;font-size:15px}
+.routes a:hover,.routes a:focus-visible{background:var(--a);color:var(--bg)}
