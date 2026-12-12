@@ -1,5 +1,14 @@
 # Continuidade · 12 de dezembro de 2026
 
+## Identidade · decisão aprovada em 12 de dezembro de 2026
+
+Assinatura institucional da GoWorld.Digital aprovada pelo responsável do projeto.
+
+- EN — **Learn. Create. Sell. Grow.**
+- PT — **Aprende. Cria. Vende. Cresce.**
+
+A assinatura aplica-se à GWD. A escolha do modelo de integração com o AtlasClub continua em avaliação. Esta decisão não altera a assinatura do AtlasClub, não aprova uma licença Enterprise e não cria organizações ou partilha de dados.
+
 ## Ponto de partida
 
 - V1 estática congelada em 61aaaa0216ca9df1cef9b740480e20fb00c09589. Migração funcional em 3d6f3768172f0e63d9ddabc182183032af2ac68f. Confirmar a revisão atual com `git log -5 --oneline` antes de assumir que este ponto continua atual.
